@@ -1,0 +1,30 @@
+{
+  "strategy_analizatorb_tw": {
+    "description": "AnalizatorB — TradingView drawdown-zone strategy: buys three zones below the last high and takes profit back at it; backtested on BTC/USDT (5 years) and ETH/USDT (9 years)",
+    "stack": "Pine Script, Python"
+  },
+  "indicator_boxinside_tw": {
+    "description": "BoxInside — per-candle volume profile for TradingView with POC and VAH / VAL value-area borders, ported from MetaTrader 4",
+    "stack": "Pine Script"
+  },
+  "btc-liquidation": {
+    "description": "Real-time BTCUSDT perpetual chart with every liquidation drawn as a bubble at its price and time",
+    "stack": "TypeScript"
+  },
+  "wallet-graph": {
+    "description": "Crypto wallet relationship graph",
+    "stack": "TypeScript"
+  },
+  "p2p-scanner-dex-cex": {
+    "description": "P2P price scanner across DEX & CEX",
+    "stack": "TypeScript"
+  },
+  "crypto-orderbook": {
+    "description": "Real-time crypto order book",
+    "stack": "TypeScript"
+  },
+  "youtube-analyzer": {
+    "description": "Every Video & Short of any YouTube channel in one sortable table — metrics, virality score, snapshot comparison and Excel export",
+    "stack": "TypeScript"
+  }
+}

@@ -119,6 +119,7 @@
 
 ### 📦 Featured projects
 
+<!-- projects:start -->
 <table>
   <tr>
     <th width="28%" align="left">Project</th>
@@ -126,46 +127,52 @@
     <th align="left">Stack</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/lpcms/strategy_analizatorb_tw"><b>strategy_analizatorb_tw</b></a></td>
+    <td><a href="https://github.com/mindmixsite/game_last_bridge"><b>game_last_bridge</b></a></td>
+    <td>The Last Bridge Game · <a href="https://mindmix.site/en/game/">live demo</a></td>
+    <td>HTML</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/lpcms/instagram-analyzer"><b>instagram&#8209;analyzer</b></a></td>
+    <td>—</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/mindmixsite/strategy_analizatorb_tw"><b>strategy_analizatorb_tw</b></a></td>
     <td>AnalizatorB — TradingView drawdown-zone strategy: buys three zones below the last high and takes profit back at it; backtested on BTC/USDT (5 years) and ETH/USDT (9 years)</td>
-    <td>Pine&nbsp;Script, Python</td>
+    <td>Pine Script, Python</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/lpcms/indicator_boxinside_tw"><b>indicator_boxinside_tw</b></a></td>
+    <td><a href="https://github.com/mindmixsite/indicator_boxinside_tw"><b>indicator_boxinside_tw</b></a></td>
     <td>BoxInside — per-candle volume profile for TradingView with POC and VAH / VAL value-area borders, ported from MetaTrader 4</td>
-    <td>Pine&nbsp;Script</td>
+    <td>Pine Script</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/lpcms/btc-liquidation"><b>btc&#8209;liquidation</b></a></td>
+    <td><a href="https://github.com/mindmixsite/btc-liquidation"><b>btc&#8209;liquidation</b></a></td>
     <td>Real-time BTCUSDT perpetual chart with every liquidation drawn as a bubble at its price and time</td>
     <td>TypeScript</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/lpcms/wallet-graph"><b>wallet&#8209;graph</b></a></td>
+    <td><a href="https://github.com/mindmixsite/wallet-graph"><b>wallet&#8209;graph</b></a></td>
     <td>Crypto wallet relationship graph</td>
     <td>TypeScript</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/lpcms/p2p-scanner-dex-cex"><b>p2p&#8209;scanner&#8209;dex&#8209;cex</b></a></td>
+    <td><a href="https://github.com/mindmixsite/p2p-scanner-dex-cex"><b>p2p&#8209;scanner&#8209;dex&#8209;cex</b></a></td>
     <td>P2P price scanner across DEX &amp; CEX · <a href="https://p2p-scanner-dex-cex.vercel.app">live demo</a></td>
     <td>TypeScript</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/lpcms/crypto-orderbook"><b>crypto&#8209;orderbook</b></a></td>
+    <td><a href="https://github.com/mindmixsite/crypto-orderbook"><b>crypto&#8209;orderbook</b></a></td>
     <td>Real-time crypto order book · <a href="https://crypto-orderbook-sandy.vercel.app">live demo</a></td>
     <td>TypeScript</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/lpcms/youtube-analyzer"><b>youtube&#8209;analyzer</b></a></td>
-    <td>Every Video &amp; Short of any YouTube channel in one sortable table — metrics, virality score, snapshot comparison and Excel export</td>
-    <td>TypeScript</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/lpcms/gocar"><b>gocar</b></a></td>
-    <td>Commercial car rental &amp; booking platform</td>
+    <td><a href="https://github.com/mindmixsite/youtube-analyzer"><b>youtube&#8209;analyzer</b></a></td>
+    <td>Every Video &amp; Short of any YouTube channel in one sortable table — metrics, virality score, snapshot comparison and Excel export · <a href="https://youtube-analyzer-nine-hazel.vercel.app/">live demo</a></td>
     <td>TypeScript</td>
   </tr>
 </table>
+<!-- projects:end -->
 
 <p align="center">
   <picture>
